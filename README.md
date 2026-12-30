@@ -12,9 +12,18 @@ Saat saya mengosongkan API key, KosEat menampilkan pesan kesalahan dan pencarian
 [Rancangan fitur](RANCANGAN.md) · Jalankan npm test untuk mengulang pengujian otomatis.
 Dokumentasi pengujian
 Tahap	Tangkapan layar
+<<<<<<< HEAD
 Persiapan	[Struktur folder proyek](docs/struktur%20folder%20proyek.png) · [Konfigurasi keamanan](docs/konfigurasi%20keamanan.png)
 Autentikasi	[Login gagal](docs/login%20gagal.png) · [Login berhasil](docs/login%20berhasil.png)
 Pembuatan draf	[Hasil AI](docs/hasil%20ai.png)
 Pemeriksaan database	[Sebelum konfirmasi](docs/sebelum%20konfirmasi.png) · [Setelah konfirmasi](docs/setelah%20konfirmasi.png)
 Penanganan kesalahan	[Error API](docs/error%20api.png) · [Prompt injection](docs/prompt%20injection.png) · [Validasi input](docs/validasi%20input.png)
 Pengujian otomatis	[Hasil unit test](docs/unit-test.png)
+=======
+Persiapan	[Struktur folder proyek](screenshoot/struktur%20folder%20proyek.png) · [Konfigurasi keamanan](screenshoot/konfigurasi%20keamanan.png)
+Autentikasi	[Login gagal](screenshoot/login%20gagal.png) · [Login berhasil](screenshoot/login%20berhasil.png)
+Pembuatan draf	[Hasil AI](screenshoot/hasil%20ai.png)
+Pemeriksaan database	[Sebelum konfirmasi](screenshoot/sebelum%20konfirmasi.png) · [Setelah konfirmasi](screenshoot/setelah%20konfirmasi.png)
+Penanganan kesalahan	[Error API](screenshoot/error%20api.png) · [Prompt injection](screenshoot/prompt%20injection.png) · [Validasi input](screenshoot/validasi%20input.png)
+Pengujian otomatis	[Hasil unit test](screenshoot/unit-test.png)
+>>>>>>> 309e14f (Memperbaiki link screenshot README)
